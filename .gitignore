@@ -1,0 +1,41 @@
+# Dependencies
+/node_modules/
+
+# Builds
+/.next/
+/.next-e2e/
+/out/
+/build/
+*.tsbuildinfo
+next-env.d.ts
+
+# Tests
+/coverage/
+/test-results/
+/playwright-report/
+/blob-report/
+
+# Secrets and settings for one machine
+.env*
+!.env.example
+*.pem
+*.key
+.vercel/
+.claude/settings.local.json
+.claude/worktrees/
+/supabase/.temp/
+/supabase/.branches/
+
+# Backups downloaded from the app hold personal data
+stillroom-*.json
+
+# Logs
+*.log
+
+# Editors and operating systems
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini
