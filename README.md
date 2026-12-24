@@ -49,7 +49,8 @@ npm run dev
 
 ### 3. Deploy (Vercel, free tier)
 
-To publish changes to a site that is already set up, run `npx vercel --prod`. For a new one:
+Once the repository is connected to Vercel (**Settings > Git**), every push to `main` publishes the site, and other branches get a
+preview that uses the same database. Run the tests before pushing. To set up a new site:
 
 Your phone needs an `https://` address, because installing and offline use don't work over plain `http://`.
 
